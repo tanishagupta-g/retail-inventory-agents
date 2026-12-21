@@ -1,7 +1,6 @@
 from flask import Flask, send_from_directory, jsonify
 from flask_cors import CORS
 import os
-
 from agents.store_agent import StoreAgent
 from agents.customer_agent import CustomerAgent
 from agents.warehouse_agent import WarehouseAgent
@@ -13,7 +12,7 @@ CORS(app)
 @app.route("/")
 def serve_index():
     return send_from_directory(app.static_folder, "index.html")
-
+# route
 @app.route("/script.js")
 def serve_script():
     return send_from_directory(app.static_folder, "script.js")
