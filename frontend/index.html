@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Retail Inventory Simulation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Retail Inventory Simulation</h1>
+        <p class="subtitle">Customer, store, warehouse and supplier agents working together, one day at a time.</p>
+    </header>
+
+    <div class="controls">
+        <button id="step-btn">Run 1 day</button>
+        <button id="step10-btn">Run 10 days</button>
+        <button id="reset-btn" class="secondary">Reset</button>
+    </div>
+
+    <p id="error" class="error" hidden></p>
+
+    <section class="cards">
+        <div class="card"><span class="label">Day</span><span id="day" class="value">0</span></div>
+        <div class="card"><span class="label">Store stock</span><span id="store_stock" class="value">-</span></div>
+        <div class="card"><span class="label">Warehouse stock</span><span id="warehouse_stock" class="value">-</span></div>
+        <div class="card"><span class="label">Lost sales</span><span id="lost_sales" class="value">-</span></div>
+        <div class="card"><span class="label">Supplier shipped</span><span id="supplier_total_shipped" class="value">-</span></div>
+    </section>
+
+    <section class="panel">
+        <h2>Latest day</h2>
+        <ul id="events"><li class="muted">Run the simulation to see what the agents do.</li></ul>
+    </section>
+
+    <section class="panel">
+        <h2>History</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Demand</th>
+                    <th>Sold</th>
+                    <th>Forecast</th>
+                    <th>Restocked</th>
+                    <th>Store</th>
+                    <th>Warehouse</th>
+                </tr>
+            </thead>
+            <tbody id="history"></tbody>
+        </table>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
